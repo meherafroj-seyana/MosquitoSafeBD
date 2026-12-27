@@ -1,0 +1,15 @@
+streamlit
+streamlit-folium
+fastapi
+uvicorn
+pydantic
+requests
+scikit-learn
+pandas
+numpy
+networkx
+python-constraint
+matplotlib
+folium
+pytest
+httpx
