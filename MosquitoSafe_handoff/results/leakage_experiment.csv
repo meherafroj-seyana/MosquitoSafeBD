@@ -1,6 +1,0 @@
-,accuracy,precision,recall,f1,roc_auc
-"Symptoms only (app, citizen)",0.963 ± 0.007,0.972 ± 0.010,0.959 ± 0.016,0.965 ± 0.007,0.994 ± 0.003
-"Symptoms + platelets (app, platelet count only)",0.976 ± 0.007,0.978 ± 0.009,0.978 ± 0.019,0.977 ± 0.006,0.998 ± 0.001
-"Symptoms + platelets + WBC (app, blood test)",0.979 ± 0.005,0.985 ± 0.009,0.976 ± 0.017,0.980 ± 0.005,0.998 ± 0.001
-"Symptoms + NS1/IgM/IgG (leakage, not used)",0.999 ± 0.002,1.000 ± 0.000,0.998 ± 0.004,0.999 ± 0.002,1.000 ± 0.000
-"NS1 alone (leakage, not used)",0.986 ± 0.006,1.000 ± 0.000,0.974 ± 0.011,0.987 ± 0.006,0.987 ± 0.005

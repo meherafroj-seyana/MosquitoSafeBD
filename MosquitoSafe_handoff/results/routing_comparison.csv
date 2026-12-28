@@ -1,4 +1,0 @@
-algorithm,mean_cost_min,mean_nodes_expanded,mean_runtime_ms,optimal_pct
-A*,26.671,15.36,0.25,100.0
-Dijkstra,26.671,21.5,0.1,100.0
-BFS,31.531,21.5,0.033,30.61
